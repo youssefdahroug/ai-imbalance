@@ -18,6 +18,10 @@ all three splits (which is why the imbalance is present in the test split too).
 Features: ResNet-18 (ImageNet weights), images resized to 160x160, the 512-d penultimate vector,
 one vector per photo, **nothing fine-tuned**. The question is what to do on top of fixed features.
 
+This is the same dataset and the same feature pipeline as the earlier Day 24 project
+([ai-caltech](https://github.com/youssefdahroug/ai-caltech)), reused on purpose: with the data and
+the features held fixed, the only thing that changes is how the class imbalance is handled.
+
 ## Protocol
 
 Every configuration is chosen on the **validation** split:
